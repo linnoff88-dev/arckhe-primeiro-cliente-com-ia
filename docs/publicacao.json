@@ -1,6 +1,6 @@
 {
-  "kit": "https://linnoff88-dev.github.io/arckhe-/guia/",
-  "repo": "https://github.com/linnoff88-dev/primeiro-cliente-com-ia",
+  "kit": "https://linnoff88-dev.github.io/arckhe-primeiro-cliente-com-ia/guia/",
+  "repo": "https://github.com/linnoff88-dev/arckhe-primeiro-cliente-com-ia",
   "kit_commit": "c233498",
   "portal": "d4d9bd9",
   "buscas": "fb4544c",
@@ -42,7 +42,7 @@
       "duration_label": "45 s"
     }
   },
-  "player": "https://linnoff88-dev.github.io/arckhe-/videos/",
+  "player": "https://linnoff88-dev.github.io/arckhe-primeiro-cliente-com-ia/arckhe-/videos/",
   "release": "https://github.com/linnoff88-dev/arckhe-primeiro-cliente-com-ia/releases/tag/video-v1.0.0",
   "portal_videos": "89c82ff",
   "portal_videos_url": "https://ARCKHÉ AI/videos/",
