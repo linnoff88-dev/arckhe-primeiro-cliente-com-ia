@@ -11,7 +11,7 @@ Un kit gratuito para quienes están aprendiendo inteligencia artificial y quiere
 ## Guía y kit
 
 - [Guía gratuita](https://linnoff88-dev.github.io/arckhe-primeiro-cliente-com-ia/guia/es/)
-- [Descargar el kit](https://linnoff88-dev.github.io/arckhe-primeiro-cliente-com-ia/guia/es/primeiro-cliente-kit.zip)
+- [Descargar el kit](https://linnoff88-dev.github.io/arckhe-primeiro-cliente-com-ia/guia/es)
 - [Plantillas de trabajo](kit/)
 
 ## Cómo usar
