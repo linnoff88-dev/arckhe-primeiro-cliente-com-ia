@@ -11,7 +11,7 @@ A free kit for people learning artificial intelligence who want to try offering 
 ## Guide and kit
 
 - [Free guide](https://linnoff88-dev.github.io/arckhe-primeiro-cliente-com-ia/guia/en/)
-- [Download the kit](https://linnoff88-dev.github.io/arckhe-primeiro-cliente-com-ia/guia/en)
+- [Download the kit](https://linnoff88-dev.github.io/arckhe-primeiro-cliente-com-ia/guia/en/)
 - [Work templates](kit/)
 
 ## How to use
